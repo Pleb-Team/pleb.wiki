@@ -1,4 +1,4 @@
-# Welcome to the pleb wiki!
+# Pleb wiki
 
 ### Howto Development
 
@@ -13,3 +13,5 @@
 #### Drawings with diagrams.net and Github support
 * for architecture graph look for [diagrams github support](https://www.diagrams.net/blog/github-support)
 
+#### Android apk signing
+* https://developer.android.com/studio/publish/app-signing
