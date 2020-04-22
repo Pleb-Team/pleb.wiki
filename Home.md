@@ -15,3 +15,7 @@
 
 #### Android apk signing
 * https://developer.android.com/studio/publish/app-signing
+
+#### Multiplayer alternatives for cross platform
+* https://support.google.com/googleplay/android-developer/answer/9469745 Google Play Game Service is deprecated
+* Unity3d https://docs.unity3d.com/Manual/MobileNetworking.html
